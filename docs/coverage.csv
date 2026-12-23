@@ -1,0 +1,27 @@
+﻿kod,fan,rasmiy_domen,konikma_en,konikma_uz,dars,dars_mashqi,takrorlash_savoli,diagnostika,sinov,boshliq
+M.FND.ARITH,MATH,Foundation,Fractions and signed numbers,"Kasr, ishora va amallar",0,0,0,2,0,dars + mashq + takrorlash
+M.ALG.LIN1,MATH,Algebra,Linear equations in one variable,Bir noma’lumli chiziqli tenglama,1,10,3,4,1,yo‘q
+M.ALG.FUNC,MATH,Algebra,Linear functions,Chiziqli funksiya va grafik,0,0,0,1,1,dars + mashq + takrorlash
+M.ALG.SYS,MATH,Algebra,Systems of two linear equations,Chiziqli tenglamalar sistemasi,0,0,0,0,1,dars + mashq + takrorlash
+M.ALG.INEQ,MATH,Algebra,Linear inequalities,Chiziqli tengsizlik,0,0,0,1,0,dars + mashq + takrorlash
+M.ADV.EQUIV,MATH,Advanced Math,Equivalent expressions,"Teng ifodalar, daraja va ildiz",0,0,0,1,1,dars + mashq + takrorlash
+M.ADV.NLEQ,MATH,Advanced Math,Nonlinear equations,Kvadrat va nochiziqli tenglama,1,10,2,1,1,yo‘q
+M.ADV.NLFUNC,MATH,Advanced Math,Nonlinear functions,Nochiziqli funksiya,0,0,0,0,1,dars + mashq + takrorlash
+M.PSD.RATIO,MATH,Problem-Solving and Data Analysis,"Ratios, rates, and units","Nisbat, tezlik va birliklar",0,0,0,1,0,dars + mashq + takrorlash
+M.PSD.PCT,MATH,Problem-Solving and Data Analysis,Percentages,Foiz,1,10,2,2,1,yo‘q
+M.PSD.DATA,MATH,Problem-Solving and Data Analysis,"Data, statistics, and probability","Jadval, statistika va ehtimollik",0,0,0,1,1,dars + mashq + takrorlash
+M.GEO.AREA,MATH,Geometry and Trigonometry,Area and volume,Yuza va hajm,0,0,0,1,0,dars + mashq + takrorlash
+M.GEO.TRI,MATH,Geometry and Trigonometry,"Angles, triangles, and trigonometry","Burchak, uchburchak va trigonometriya",1,10,2,1,1,yo‘q
+M.GEO.CIRC,MATH,Geometry and Trigonometry,Circles,Aylana,0,0,0,0,1,dars + mashq + takrorlash
+M.LANG.TERMS,MATH,Foundation,Mathematical English,Matematik ingliz tili,0,0,0,2,0,dars + mashq + takrorlash
+R.FND.SENT,RW,Foundation,"Subject, verb, and simple text","Ega, kesim va sodda matn",0,0,0,2,0,dars + mashq + takrorlash
+R.INF.MAIN,RW,Information and Ideas,Central ideas and details,Asosiy fikr va tafsilot,0,0,0,1,1,dars + mashq + takrorlash
+R.INF.EVID,RW,Information and Ideas,Command of evidence,Matn va jadvaldan dalil,0,0,0,1,1,dars + mashq + takrorlash
+R.INF.INFER,RW,Information and Ideas,Inferences,Xulosa,0,0,0,1,1,dars + mashq + takrorlash
+R.CRA.WORDS,RW,Craft and Structure,Words in context,So‘zning kontekstdagi ma’nosi,0,0,0,2,1,dars + mashq + takrorlash
+R.CRA.PURP,RW,Craft and Structure,Text structure and purpose,Matn tuzilishi va maqsadi,0,0,0,1,0,dars + mashq + takrorlash
+R.CRA.CROSS,RW,Craft and Structure,Cross-text connections,Ikki matn aloqasi,0,0,0,0,1,dars + mashq + takrorlash
+R.EXP.TRANS,RW,Expression of Ideas,Transitions,Mantiqiy o‘tish,1,10,2,1,1,yo‘q
+R.EXP.SYNTH,RW,Expression of Ideas,Rhetorical synthesis,Qaydlardan maqsadli gap,0,0,0,1,1,dars + mashq + takrorlash
+R.SEC.BOUND,RW,Standard English Conventions,Boundaries,Gap chegaralari va punktuatsiya,1,10,2,2,2,yo‘q
+R.SEC.FORM,RW,Standard English Conventions,"Form, structure, and sense","Fe’l, olmosh va moslashuv",0,0,0,1,1,dars + mashq + takrorlash

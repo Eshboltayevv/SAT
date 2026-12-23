@@ -1,0 +1,1 @@
+export default function Loading() { return <div role="status" aria-label="Yuklanmoqda"><div className="skeleton" style={{ height: 46, maxWidth: 420 }} /><div className="skeleton" /><div className="skeleton" /></div>; }

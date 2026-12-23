@@ -1,0 +1,11 @@
+{
+  "name": "Zina Prep",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "onCreateCommand": "npm ci && npx playwright-core install --with-deps chromium && npm run build",
+  "postAttachCommand": "npm start",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Zina Prep sayti", "onAutoForward": "openBrowser" },
+    "5544": { "label": "Baza", "onAutoForward": "ignore" }
+  }
+}

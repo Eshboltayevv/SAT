@@ -1,0 +1,3 @@
+import { GRAPH } from '../../../../content/graph';
+export const metadata = { title: 'Grafik kalkulyator akademiyasi' };
+export default function Page() { return <div className="narrow"><h1>Grafik kalkulyator akademiyasi</h1><p className="lead">O‘nta qisqa mashq. Har birida: nimani kiritaman, nimani ko‘raman, qanday tekshiraman.</p><ol>{GRAPH.map((g) => <li key={g.id}><a href={`/akademiya/${g.id}`}>{g.title}</a></li>)}</ol><a className="btn ghost" href="/akademiya/erkin">Erkin kalkulyator</a><p className="small-note" style={{ marginTop: 20 }}>Bu o‘zimiz yozgan kalkulyator, Desmos emas. Imtihonda Bluebook ichidagi kalkulyator bo‘ladi. Uni <a href="https://www.desmos.com/practice" target="_blank" rel="noopener noreferrer">Desmos saytida</a> ham mashq qiling.</p></div>; }

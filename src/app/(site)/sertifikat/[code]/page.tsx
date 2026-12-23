@@ -1,0 +1,4 @@
+import { notFound } from 'next/navigation';
+import { db } from '@/lib/db';
+export const metadata = { title: 'Kurs sertifikati' };
+export default async function Page({ params }: { params: Promise<{ code: string }> }) { const c = await db.certificate.findUnique({ where: { code: (await params).code }, include: { user: { select: { name: true } } } }); if (!c) notFound(); return <div className="narrow card" style={{ textAlign: 'center', padding: 48 }}><p className="tag">Zina Prep, ichki kurs sertifikati</p><h1>{c.user.name}</h1><p className="lead" style={{ margin: '0 auto 1em' }}>{c.course === 'math-core' ? 'SAT Math: asosdan boshlab' : 'Reading and Writing'} kursining tayyor darslarini tugatdi.</p><p>{c.issuedAt.toISOString().slice(0, 10)}. Kod: {c.code}</p><p className="small-note">Bu rasmiy SAT sertifikati yoki bali emas. College Board bilan bog‘liq emas.</p></div>; }

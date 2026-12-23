@@ -1,0 +1,3 @@
+import { Diagnostic } from '@/components/flows';
+export const metadata = { title: 'Diagnostika' };
+export default async function Page({ searchParams }: { searchParams: Promise<{ yol?: string }> }) { const math = (await searchParams).yol === 'math'; if (math) return <div className="narrow"><h1>Math diagnostikasi</h1><p className="lead">16 savol: to‘rt domen va matematik ingliz tili. Ayrim masalalar o‘zbekcha, ayrimlari inglizcha.</p><Diagnostic track="MATH" /></div>; return <div className="narrow"><h1>Diagnostika</h1><p className="lead">Math va Reading and Writing bo‘yicha 10 tadan savol. Bilmasangiz, taxmin qilmang: "Bilmayman" ham foydali javob.</p><Diagnostic /></div>; }

@@ -1,0 +1,9 @@
+# Ixtiyoriy: npm run db:start o'rniga Docker orqali Postgres
+services:
+  db:
+    image: postgres:16
+    environment: { POSTGRES_USER: zina, POSTGRES_PASSWORD: zina, POSTGRES_DB: zina }
+    ports: ["127.0.0.1:5544:5432"]
+    volumes: ["zina_pg:/var/lib/postgresql/data"]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U zina"], interval: 3s, retries: 20 }
+volumes: { zina_pg: {} }

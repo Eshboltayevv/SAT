@@ -1,0 +1,1 @@
+export default function NF() { return <main><div className="wrap narrow"><h1>Bunday sahifa yo‘q</h1><p className="lead">Havola eskirgan yoki noto‘g‘ri yozilgan bo‘lishi mumkin.</p><a className="btn" href="/">Bosh sahifaga</a></div></main>; }

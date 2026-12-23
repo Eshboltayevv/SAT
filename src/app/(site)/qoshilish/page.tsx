@@ -1,0 +1,4 @@
+import { Form } from '@/components/tools';
+import { getUser } from '@/server/auth';
+export const metadata = { title: 'Guruhga qo‘shilish' };
+export default async function Page({ searchParams }: { searchParams: Promise<{ kod?: string }> }) { const u = await getUser(), kod = ((await searchParams).kod ?? '').replace(/[^A-Za-z0-9]/g, '').slice(0, 20); return <div className="narrow"><h1>Guruhga qo‘shilish</h1>{!u || u.isGuest ? <><p className="lead">O‘qituvchi natijangizni ko‘rishi uchun avval hisob oching. Shaxsiy testlaringiz va izohlaringiz unga ko‘rinmaydi.</p><a className="btn" href={`/kirish?tab=yangi&next=${encodeURIComponent(`/qoshilish?kod=${kod}`)}`}>Hisob ochish yoki kirish</a></> : <Form path="group/join" label="Qo‘shilish" then="/topshiriqlar" fields={[{ name: 'code', label: 'Taklif kodi', value: kod, required: true }]} />}</div>; }

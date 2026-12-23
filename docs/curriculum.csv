@@ -1,0 +1,43 @@
+﻿hafta,fan,domen,konikma_kodi,konikma,mavzu,dars_id,holat,otish_mezoni
+tayanch,MATH,Foundation,M.FND.ARITH,"Kasr, ishora va amallar","Tayanch: kasr, manfiy son, amallar tartibi, sodda algebra",,yozilmagan,Ikki yangi to‘plamda 80%
+tayanch,RW,Foundation,R.FND.SENT,"Ega, kesim va sodda matn","Tayanch: ega-kesim, so‘z turkumi, savol kalitlari",,yozilmagan,Ikki yangi to‘plamda 80%
+1,MATH,Algebra,M.ALG.LIN1,Bir noma’lumli chiziqli tenglama,Bir noma’lumli chiziqli tenglama,chiziqli-tenglama,"demo tayyor, ekspert kutilmoqda",Ikki yangi to‘plamda 80%
+1,RW,Standard English Conventions,R.SEC.BOUND,Gap chegaralari va punktuatsiya,Gap chegaralari: to‘liq va tobe gap,gap-chegaralari,"demo tayyor, ekspert kutilmoqda",Ikki yangi to‘plamda 80%
+2,MATH,Algebra,M.ALG.FUNC,Chiziqli funksiya va grafik,Chiziqli funksiya va grafik,,yozilmagan,Ikki yangi to‘plamda 80%
+2,RW,Standard English Conventions,R.SEC.BOUND,Gap chegaralari va punktuatsiya,"Punktuatsiya: nuqtali vergul, ikki nuqta, izoh",,yozilmagan,Ikki yangi to‘plamda 80%
+3,MATH,Algebra,M.ALG.SYS,Chiziqli tenglamalar sistemasi,Tenglamalar sistemasi,,yozilmagan,Ikki yangi to‘plamda 80%
+3,RW,Standard English Conventions,R.SEC.FORM,"Fe’l, olmosh va moslashuv",Fe’l zamoni va ega-kesim moslashuvi,,yozilmagan,Ikki yangi to‘plamda 80%
+4,MATH,Algebra,M.ALG.INEQ,Chiziqli tengsizlik,Chiziqli tengsizlik,,yozilmagan,Ikki yangi to‘plamda 80%
+4,RW,Standard English Conventions,R.SEC.FORM,"Fe’l, olmosh va moslashuv","Olmosh, parallel tuzilma, aniqlovchi",,yozilmagan,Ikki yangi to‘plamda 80%
+5,MATH,Advanced Math,M.ADV.EQUIV,"Teng ifodalar, daraja va ildiz","Daraja, ildiz va ko‘phad",,yozilmagan,Ikki yangi to‘plamda 80%
+5,RW,Craft and Structure,R.CRA.WORDS,So‘zning kontekstdagi ma’nosi,So‘z ma’nosi: kontekst ishoralari,,yozilmagan,Ikki yangi to‘plamda 80%
+6,MATH,Advanced Math,M.ADV.NLEQ,Kvadrat va nochiziqli tenglama,Kvadrat tenglama,kvadrat-tenglama,"demo tayyor, ekspert kutilmoqda",Ikki yangi to‘plamda 80%
+6,RW,Craft and Structure,R.CRA.PURP,Matn tuzilishi va maqsadi,Matn tuzilishi va muallif maqsadi,,yozilmagan,Ikki yangi to‘plamda 80%
+7,MATH,Advanced Math,M.ADV.EQUIV,"Teng ifodalar, daraja va ildiz",Ratsional ifoda,,yozilmagan,Ikki yangi to‘plamda 80%
+7,RW,Craft and Structure,R.CRA.CROSS,Ikki matn aloqasi,Ikki matnni solishtirish,,yozilmagan,Ikki yangi to‘plamda 80%
+8,MATH,Advanced Math,M.ADV.NLFUNC,Nochiziqli funksiya,Kvadrat va eksponensial funksiya,,yozilmagan,Ikki yangi to‘plamda 80%
+8,RW,Craft and Structure,R.CRA.WORDS,So‘zning kontekstdagi ma’nosi,Aniq va mos so‘z tanlash,,yozilmagan,Ikki yangi to‘plamda 80%
+9,MATH,Problem-Solving and Data Analysis,M.PSD.RATIO,"Nisbat, tezlik va birliklar","Nisbat, tezlik, birliklar",,yozilmagan,Ikki yangi to‘plamda 80%
+9,RW,Information and Ideas,R.INF.MAIN,Asosiy fikr va tafsilot,Asosiy fikr va tafsilot,,yozilmagan,Ikki yangi to‘plamda 80%
+10,MATH,Problem-Solving and Data Analysis,M.PSD.PCT,Foiz,Foiz va foizli model,foiz-asl-narx,"demo tayyor, ekspert kutilmoqda",Ikki yangi to‘plamda 80%
+10,RW,Information and Ideas,R.INF.EVID,Matn va jadvaldan dalil,Matndan dalil topish,,yozilmagan,Ikki yangi to‘plamda 80%
+11,MATH,Problem-Solving and Data Analysis,M.PSD.DATA,"Jadval, statistika va ehtimollik","Jadval, markaz va tarqoqlik",,yozilmagan,Ikki yangi to‘plamda 80%
+11,RW,Information and Ideas,R.INF.EVID,Matn va jadvaldan dalil,Jadval va diagrammadan dalil,,yozilmagan,Ikki yangi to‘plamda 80%
+12,MATH,Problem-Solving and Data Analysis,M.PSD.DATA,"Jadval, statistika va ehtimollik","Ehtimollik, tanlanma va xulosa",,yozilmagan,Ikki yangi to‘plamda 80%
+12,RW,Information and Ideas,R.INF.INFER,Xulosa,Mantiqiy xulosa,,yozilmagan,Ikki yangi to‘plamda 80%
+13,MATH,Geometry and Trigonometry,M.GEO.AREA,Yuza va hajm,Yuza va hajm,,yozilmagan,Ikki yangi to‘plamda 80%
+13,RW,Expression of Ideas,R.EXP.TRANS,Mantiqiy o‘tish,Mantiqiy o‘tish,transitions,"demo tayyor, ekspert kutilmoqda",Ikki yangi to‘plamda 80%
+14,MATH,Geometry and Trigonometry,M.GEO.CIRC,Aylana,Aylana,,yozilmagan,Ikki yangi to‘plamda 80%
+14,RW,Expression of Ideas,R.EXP.TRANS,Mantiqiy o‘tish,"O‘tish: zidlik, natija va aniqlashtirish nozikliklari",,yozilmagan,Ikki yangi to‘plamda 80%
+15,MATH,Geometry and Trigonometry,M.GEO.TRI,"Burchak, uchburchak va trigonometriya",Burchak va uchburchak,togri-uchburchak,"demo tayyor, ekspert kutilmoqda",Ikki yangi to‘plamda 80%
+15,RW,Expression of Ideas,R.EXP.SYNTH,Qaydlardan maqsadli gap,Qaydlardan maqsadli gap,,yozilmagan,Ikki yangi to‘plamda 80%
+16,MATH,Geometry and Trigonometry,M.GEO.TRI,"Burchak, uchburchak va trigonometriya",Trigonometriya,,yozilmagan,Ikki yangi to‘plamda 80%
+16,RW,Expression of Ideas,R.EXP.SYNTH,Qaydlardan maqsadli gap,Aralash Expression of Ideas,,yozilmagan,Ikki yangi to‘plamda 80%
+17,MATH,Advanced Math,M.ADV.NLFUNC,Nochiziqli funksiya,Zaif mavzu va grafik kalkulyator,,yozilmagan,To‘liq sinov va xato tahlili
+17,RW,Information and Ideas,R.INF.MAIN,Asosiy fikr va tafsilot,Tez o‘qish strategiyasi,,yozilmagan,To‘liq sinov va xato tahlili
+18,MATH,Algebra,M.ALG.SYS,Chiziqli tenglamalar sistemasi,To‘liq sinov 1 va xato tahlili,,yozilmagan,To‘liq sinov va xato tahlili
+18,RW,Information and Ideas,R.INF.INFER,Xulosa,To‘liq sinov 1 va xato tahlili,,yozilmagan,To‘liq sinov va xato tahlili
+19,MATH,Problem-Solving and Data Analysis,M.PSD.DATA,"Jadval, statistika va ehtimollik","To‘liq sinov 2, individual qayta mashq",,yozilmagan,To‘liq sinov va xato tahlili
+19,RW,Standard English Conventions,R.SEC.BOUND,Gap chegaralari va punktuatsiya,"To‘liq sinov 2, individual qayta mashq",,yozilmagan,To‘liq sinov va xato tahlili
+20,MATH,Algebra,M.ALG.LIN1,Bir noma’lumli chiziqli tenglama,To‘liq sinov 3 va vaqt taqsimoti,,yozilmagan,To‘liq sinov va xato tahlili
+20,RW,Expression of Ideas,R.EXP.TRANS,Mantiqiy o‘tish,To‘liq sinov 3 va vaqt taqsimoti,,yozilmagan,To‘liq sinov va xato tahlili

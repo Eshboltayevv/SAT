@@ -1,0 +1,20 @@
+﻿tur,id,nomi,hajm_hozir,reja,holat,huquq
+dars,foiz-asl-narx,Foiz: chegirma va asl narx,12 savol,,"qoralama, ekspert kutilmoqda",original
+dars,chiziqli-tenglama,Chiziqli tenglama: shartdan tenglamagacha,12 savol,,"qoralama, ekspert kutilmoqda",original
+dars,kvadrat-tenglama,Kvadrat tenglama: ildizlar va savol tili,12 savol,,"qoralama, ekspert kutilmoqda",original
+dars,togri-uchburchak,To‘g‘ri burchakli uchburchak va trigonometriya,12 savol,,"qoralama, ekspert kutilmoqda",original
+dars,transitions,"Mantiqiy o‘tish: However, Therefore, For example",12 savol,,"qoralama, ekspert kutilmoqda",original
+dars,gap-chegaralari,"Gap chegaralari: nuqta, vergul, nuqtali vergul",12 savol,,"qoralama, ekspert kutilmoqda",original
+kitob,math-asoslari,SAT Math Zero to 800,"6 bob, 9 bet",300 bet,namuna,original
+kitob,iboralar,SAT Mathematical Vocabulary,"7 bob, 14 bet",120 bet,sinov nashri,original
+kitob,formulalar,SAT Math Formula Book,"3 bob, 6 bet",50 bet,namuna,original
+kitob,grafik-masterklass,Grafik kalkulyator masterklassi,"10 bob, 13 bet",100 bet,namuna,original
+kitob,1000-savol,SAT Math 1000 Questions,"4 bob, 8 bet",250 bet,namuna,original
+kitob,tezkor-usullar,SAT Math Shortcuts,"2 bob, 5 bet",80 bet,namuna,original
+kitob,tipik-xatolar,SAT Math Common Mistakes,"2 bob, 5 bet",70 bet,namuna,original
+kitob,oqish-grammatika,SAT uchun inglizcha o‘qish va grammatika,"5 bob, 8 bet",90 bet,namuna,original
+lugat,cards,Aqlli lug‘at kartalari,62,1000+,"qoralama, ekspert kutilmoqda",original
+savollar,LESSON,Dars mashqlari,60,1000,"qoralama, ekspert kutilmoqda",original
+savollar,REVIEW,Takrorlash,13,,"qoralama, ekspert kutilmoqda",original
+savollar,DIAGNOSTIC,Diagnostika,31,,"qoralama, ekspert kutilmoqda",original
+savollar,EXAM,Yopiq sinov banki,20,441,"qoralama, ekspert kutilmoqda",original

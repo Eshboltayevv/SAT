@@ -1,0 +1,54 @@
+[
+  {
+    "id": "NAMUNA-PCT-R1",
+    "bank": "REVIEW",
+    "skill": "M.PSD.PCT",
+    "diff": 2,
+    "slot": "review",
+    "stem": "After a 40% discount, a course costs 180 thousand soums. What was the original price, in thousands of soums? (sample)",
+    "values": [
+      "300"
+    ],
+    "calc": 300,
+    "en": "$0.6x = 180$, so $x = 300$.",
+    "uz": "180 ming asl narxning 60 foizi: $0.6x = 180$, $x = 300$.",
+    "hints": [
+      "40% chegirmadan keyin necha foiz qoladi?",
+      "$0.6x = 180$."
+    ]
+  },
+  {
+    "id": "NAMUNA-TR-R1",
+    "bank": "REVIEW",
+    "skill": "R.EXP.TRANS",
+    "diff": 2,
+    "slot": "review",
+    "passage": "The committee praised the design for its low cost. ______ it questioned whether the building would be safe in an earthquake.",
+    "stem": "Which choice completes the text with the most logical transition? (sample)",
+    "choices": [
+      [
+        "At the same time,",
+        ""
+      ],
+      [
+        "As a result,",
+        "Arzonlik xavfsizlik haqidagi savolga sabab emas."
+      ],
+      [
+        "For instance,",
+        "Savol maqtovga misol emas."
+      ],
+      [
+        "In short,",
+        "Xulosa emas, yangi fikr."
+      ]
+    ],
+    "a": "A",
+    "en": "Praise and doubt are balanced against each other.",
+    "uz": "Maqtov va shubha yonma-yon: \"shu bilan birga\" — At the same time.",
+    "hints": [
+      "praised va questioned: ijobiymi, salbiymi?",
+      "\"Shu bilan birga\" ma’nosini toping."
+    ]
+  }
+]
